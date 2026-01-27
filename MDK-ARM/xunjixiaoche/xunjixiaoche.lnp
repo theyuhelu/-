@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"xunjixiaoche\startup_stm32f103xe.o"
+"xunjixiaoche\main.o"
+"xunjixiaoche\gpio.o"
+"xunjixiaoche\tim.o"
+"xunjixiaoche\stm32f1xx_it.o"
+"xunjixiaoche\stm32f1xx_hal_msp.o"
+"xunjixiaoche\stm32f1xx_hal_gpio_ex.o"
+"xunjixiaoche\stm32f1xx_hal_tim.o"
+"xunjixiaoche\stm32f1xx_hal_tim_ex.o"
+"xunjixiaoche\stm32f1xx_hal.o"
+"xunjixiaoche\stm32f1xx_hal_rcc.o"
+"xunjixiaoche\stm32f1xx_hal_rcc_ex.o"
+"xunjixiaoche\stm32f1xx_hal_gpio.o"
+"xunjixiaoche\stm32f1xx_hal_dma.o"
+"xunjixiaoche\stm32f1xx_hal_cortex.o"
+"xunjixiaoche\stm32f1xx_hal_pwr.o"
+"xunjixiaoche\stm32f1xx_hal_flash.o"
+"xunjixiaoche\stm32f1xx_hal_flash_ex.o"
+"xunjixiaoche\stm32f1xx_hal_exti.o"
+"xunjixiaoche\system_stm32f1xx.o"
+--strict --scatter "xunjixiaoche\xunjixiaoche.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "xunjixiaoche.map" -o xunjixiaoche\xunjixiaoche.axf

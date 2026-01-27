@@ -1,0 +1,17 @@
+xunjixiaoche\moto.o: ..\Core\Src\moto.c
+xunjixiaoche\moto.o: ../Core/Inc/moto.h
+xunjixiaoche\moto.o: D:\keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h
+xunjixiaoche\moto.o: .\RTE\_xunjixiaoche\RTE_Components.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Include/core_cm3.h
+xunjixiaoche\moto.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Include/cmsis_version.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+xunjixiaoche\moto.o: D:\keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h
+xunjixiaoche\moto.o: ../Core/Inc/main.h
+xunjixiaoche\moto.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+xunjixiaoche\moto.o: ../Core/Inc/stm32f1xx_hal_conf.h
+xunjixiaoche\moto.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+xunjixiaoche\moto.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+xunjixiaoche\moto.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h
